@@ -1,0 +1,259 @@
+{
+  "tonight": {
+    "label": "TEMPLATE UPGRADE IN PROGRESS — REELS REBUILD ON THE NEW TEMPLATE",
+    "percent": 68
+  },
+  "machines": [
+    {
+      "name": "Alienware",
+      "percent": 57,
+      "state": "working",
+      "status": "Template upgrade — builder being rebuilt",
+      "workers": [
+        {
+          "name": "Binder explained",
+          "task": "Stage 5 of 7 — gate · 57%",
+          "state": "working"
+        },
+        {
+          "name": "Wrapper leaf 101",
+          "task": "Stage 5 of 7 — gate · 57%",
+          "state": "working"
+        },
+        {
+          "name": "The Churchill",
+          "task": "Stage 3 of 7 — panels · 29%",
+          "state": "working"
+        },
+        {
+          "name": "pilot-macbook-20261127",
+          "task": "Stage 1 of 7 — script · 7%",
+          "state": "working"
+        },
+        {
+          "name": "pilot-mini-20261127",
+          "task": "Stage 1 of 7 — script · 7%",
+          "state": "working"
+        }
+      ],
+      "lights": [
+        {
+          "label": "ONLINE",
+          "state": "ok"
+        },
+        {
+          "label": "SUPERVISOR",
+          "state": "ok"
+        },
+        {
+          "label": "AI MODELS",
+          "state": "ok"
+        },
+        {
+          "label": "RENDERER",
+          "state": "ok"
+        },
+        {
+          "label": "PRODUCTION",
+          "state": "ok"
+        }
+      ],
+      "log": [
+        {
+          "text": "Screens fixed — display never sleeps",
+          "time": "9:19 PM"
+        },
+        {
+          "text": "Template upgrade started on both machines",
+          "time": "9:14 PM"
+        },
+        {
+          "time": "9:09 PM",
+          "text": "bank-002 — gate stage"
+        }
+      ],
+      "next": {
+        "label": "bank-001 + bank-003 rebuild on the new template",
+        "time": "Tonight"
+      }
+    },
+    {
+      "name": "Lenovo",
+      "percent": 57,
+      "state": "working",
+      "status": "Template upgrade — same package, identical version",
+      "workers": [
+        {
+          "name": "The Churchill",
+          "task": "Stage 5 of 7 — gate · 57%",
+          "state": "working"
+        },
+        {
+          "name": "pilot-alienware-20261127",
+          "task": "Stage 1 of 7 — script · 7%",
+          "state": "working"
+        },
+        {
+          "name": "pilot-macbook-20261127",
+          "task": "Stage 1 of 7 — script · 7%",
+          "state": "working"
+        },
+        {
+          "name": "pilot-mini-20261127",
+          "task": "Stage 1 of 7 — script · 7%",
+          "state": "working"
+        },
+        {
+          "name": "The Three-Seed Rule",
+          "task": "Stage 2 of 7 — narration · 21%",
+          "state": "working"
+        }
+      ],
+      "lights": [
+        {
+          "label": "ONLINE",
+          "state": "ok"
+        },
+        {
+          "label": "SUPERVISOR",
+          "state": "ok"
+        },
+        {
+          "label": "AI MODELS",
+          "state": "ok"
+        },
+        {
+          "label": "RENDERER",
+          "state": "ok"
+        },
+        {
+          "label": "PRODUCTION",
+          "state": "ok"
+        }
+      ],
+      "log": [
+        {
+          "text": "Screen woken — display stays on",
+          "time": "9:18 PM"
+        },
+        {
+          "text": "Photo move started — 12,413 files",
+          "time": "9:00 PM"
+        },
+        {
+          "time": "9:01 PM",
+          "text": "cc17-churchill — gate stage"
+        }
+      ],
+      "next": {
+        "label": "cc17 fix + bank-004 build on the new template",
+        "time": "Tonight"
+      }
+    },
+    {
+      "name": "Mac Mini",
+      "percent": 90,
+      "state": "waiting",
+      "status": "Hub — relays, board, scanner live",
+      "workers": [
+        {
+          "name": "Crew Hub",
+          "task": "Exchange + group chat hub",
+          "state": "working"
+        },
+        {
+          "name": "Job Board Keeper",
+          "task": "45 open · 25 done · 0 need Robert",
+          "state": "working"
+        },
+        {
+          "name": "Network Scanner",
+          "task": "Home-network census every 5 min",
+          "state": "working"
+        },
+        {
+          "name": "Panel Relay",
+          "task": "Carrying panel requests",
+          "state": "working"
+        },
+        {
+          "name": "Failover Watch",
+          "task": "Watching both studios",
+          "state": "working"
+        }
+      ],
+      "lights": [
+        {
+          "label": "ONLINE",
+          "state": "ok"
+        },
+        {
+          "label": "SUPERVISOR",
+          "state": "ok"
+        },
+        {
+          "label": "AI MODELS",
+          "state": "ok"
+        },
+        {
+          "label": "RENDERER",
+          "state": "ok"
+        },
+        {
+          "label": "PRODUCTION",
+          "state": "off"
+        }
+      ],
+      "log": [
+        {
+          "text": "Photo move running — Lenovo photos to the Kingston drive",
+          "time": "9:00 PM"
+        },
+        {
+          "time": "9:06 PM",
+          "text": "JB-070 added"
+        },
+        {
+          "time": "9:05 PM",
+          "text": "JB-069 claimed"
+        }
+      ],
+      "next": {
+        "label": "Photo move report",
+        "time": "By morning"
+      }
+    },
+    {
+      "name": "MacBook Air",
+      "percent": 0,
+      "state": "waiting",
+      "status": "Off rotation — Robert's screen",
+      "workers": [],
+      "lights": [
+        {
+          "label": "ONLINE",
+          "state": "ok"
+        },
+        {
+          "label": "SUPERVISOR",
+          "state": "off"
+        },
+        {
+          "label": "AI MODELS",
+          "state": "off"
+        },
+        {
+          "label": "RENDERER",
+          "state": "off"
+        },
+        {
+          "label": "PRODUCTION",
+          "state": "off"
+        }
+      ],
+      "log": [],
+      "next": null
+    }
+  ],
+  "updated_at": "2026-11-29T21:28:27-05:00"
+}
