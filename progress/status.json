@@ -1,39 +1,39 @@
 {
   "tonight": {
-    "label": "TEMPLATE UPGRADE IN PROGRESS — REELS REBUILD ON THE NEW TEMPLATE",
-    "percent": 59
+    "label": "PRODUCTION BLOCK — REELS IN PROGRESS",
+    "percent": 56
   },
   "machines": [
     {
       "name": "Alienware",
-      "percent": 29,
+      "percent": 57,
       "state": "working",
-      "status": "Template upgrade — builder being rebuilt",
+      "status": "The three-seed rule: ligero, seco, volado — gate stage",
       "workers": [
         {
-          "name": "Filler",
-          "task": "Stage 3 of 7 — panels · 29%",
-          "state": "working"
+          "name": "The three-seed rule: ligero, seco, volado",
+          "task": "Stage 5 of 7 — gate · 57%",
+          "state": "waiting"
         },
         {
           "name": "Binder explained",
           "task": "Stage 5 of 7 — gate · 57%",
-          "state": "working"
+          "state": "waiting"
         },
         {
           "name": "Wrapper leaf 101",
           "task": "Stage 5 of 7 — gate · 57%",
-          "state": "working"
+          "state": "waiting"
         },
         {
-          "name": "The Churchill",
-          "task": "Stage 3 of 7 — panels · 29%",
-          "state": "working"
-        },
-        {
-          "name": "pilot-macbook-20261127",
+          "name": "Veins in the wrapper",
           "task": "Stage 1 of 7 — script · 7%",
-          "state": "working"
+          "state": "waiting"
+        },
+        {
+          "name": "Filler",
+          "task": "Stage 4 of 7 — assembly · 43%",
+          "state": "waiting"
         }
       ],
       "lights": [
@@ -60,53 +60,53 @@
       ],
       "log": [
         {
-          "text": "Screens fixed — display never sleeps",
-          "time": "9:19 PM"
+          "time": "9:07 PM",
+          "text": "bank-004 — gate stage"
         },
         {
-          "text": "Template upgrade started on both machines",
-          "time": "9:14 PM"
+          "time": "9:07 PM",
+          "text": "bank-002 — gate stage"
         },
         {
-          "time": "9:23 PM",
-          "text": "bank-003 — panels stage"
+          "time": "9:07 PM",
+          "text": "bank-001 — gate stage"
         }
       ],
       "next": {
-        "label": "bank-001 + bank-003 rebuild on the new template",
-        "time": "Tonight"
+        "time": "1:52 AM",
+        "label": "The three-seed rule: ligero, seco, volado — checker stage"
       }
     },
     {
       "name": "Lenovo",
-      "percent": 57,
+      "percent": 21,
       "state": "working",
-      "status": "Template upgrade — same package, identical version",
+      "status": "The Nub — When a Cigar Is Done — narration stage",
       "workers": [
+        {
+          "name": "The Nub — When a Cigar Is Done",
+          "task": "Stage 2 of 7 — narration · 21%",
+          "state": "waiting"
+        },
         {
           "name": "The Churchill",
           "task": "Stage 5 of 7 — gate · 57%",
-          "state": "working"
+          "state": "waiting"
         },
         {
           "name": "pilot-alienware-20261127",
           "task": "Stage 1 of 7 — script · 7%",
-          "state": "working"
+          "state": "waiting"
         },
         {
           "name": "pilot-macbook-20261127",
           "task": "Stage 1 of 7 — script · 7%",
-          "state": "working"
+          "state": "waiting"
         },
         {
           "name": "pilot-mini-20261127",
           "task": "Stage 1 of 7 — script · 7%",
-          "state": "working"
-        },
-        {
-          "name": "The Three-Seed Rule",
-          "task": "Stage 2 of 7 — narration · 21%",
-          "state": "working"
+          "state": "waiting"
         }
       ],
       "lights": [
@@ -133,28 +133,28 @@
       ],
       "log": [
         {
-          "text": "Screen woken — display stays on",
-          "time": "9:18 PM"
+          "time": "3:29 PM",
+          "text": "verify-001 — narration stage"
         },
         {
-          "text": "Photo move started — 12,413 files",
-          "time": "9:00 PM"
-        },
-        {
-          "time": "9:28 PM",
+          "time": "3:30 PM",
           "text": "cc17-churchill — gate stage"
+        },
+        {
+          "time": "3:30 PM",
+          "text": "pilot-alienware-20261127 — script stage"
         }
       ],
       "next": {
-        "label": "cc17 fix + bank-004 build on the new template",
-        "time": "Tonight"
+        "time": "11:31 PM",
+        "label": "The Nub — When a Cigar Is Done — panels stage"
       }
     },
     {
       "name": "Mac Mini",
       "percent": 90,
       "state": "waiting",
-      "status": "Hub — relays, board, scanner live",
+      "status": "Mode: standby",
       "workers": [
         {
           "name": "Crew Hub",
@@ -163,7 +163,7 @@
         },
         {
           "name": "Job Board Keeper",
-          "task": "45 open · 26 done · 0 need Robert",
+          "task": "73 open · 27 done · 0 need Robert",
           "state": "working"
         },
         {
@@ -206,22 +206,15 @@
       ],
       "log": [
         {
-          "text": "Photo move running — Lenovo photos to the Kingston drive",
-          "time": "9:00 PM"
+          "time": "12:39 AM",
+          "text": "JB-101 claimed"
         },
         {
-          "time": "9:33 PM",
-          "text": "JB-071 done"
-        },
-        {
-          "time": "9:33 PM",
-          "text": "JB-071 added"
+          "time": "12:39 AM",
+          "text": "JB-101 started"
         }
       ],
-      "next": {
-        "label": "Photo move report",
-        "time": "By morning"
-      }
+      "next": null
     },
     {
       "name": "MacBook Air",
@@ -256,255 +249,225 @@
     }
   ],
   "network": {
-    "at": "9:32 PM",
-    "count": 39,
+    "at": "12:35 AM",
+    "count": 34,
     "known": 4,
     "devices": [
       {
         "name": "Router / Gateway",
         "ip": "192.168.0.1",
         "known": true,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Lenovo",
         "ip": "192.168.0.32",
         "known": true,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "MacBook Air",
         "ip": "192.168.0.215",
         "known": true,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Mac Mini",
         "ip": "192.168.0.227",
         "known": true,
-        "last_seen": "9:32 PM"
-      },
-      {
-        "name": "Unidentified device",
-        "ip": "192.168.0.11",
-        "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.22",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "linux.local",
         "ip": "192.168.0.30",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.34",
         "known": false,
-        "last_seen": "9:32 PM"
-      },
-      {
-        "name": "iPad",
-        "ip": "192.168.0.39",
-        "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
-        "ip": "192.168.0.59",
+        "ip": "192.168.0.39",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.62",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.68",
         "known": false,
-        "last_seen": "9:32 PM"
-      },
-      {
-        "name": "Unidentified device",
-        "ip": "192.168.0.71",
-        "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.77",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.78",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.81",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.84",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.91",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.100",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Living Room",
         "ip": "192.168.0.104",
         "known": false,
-        "last_seen": "9:32 PM"
-      },
-      {
-        "name": "Unidentified device",
-        "ip": "192.168.0.112",
-        "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.126",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.139",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
+      },
+      {
+        "name": "Unidentified device",
+        "ip": "192.168.0.145",
+        "known": false,
+        "last_seen": "12:35 AM"
       },
       {
         "name": "SpZc-558AF2",
         "ip": "192.168.0.153",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.170",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.172",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.183",
         "known": false,
-        "last_seen": "9:32 PM"
-      },
-      {
-        "name": "Unidentified device",
-        "ip": "192.168.0.186",
-        "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.189",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.198",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.204",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.212",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
-        "name": "Unidentified device",
-        "ip": "192.168.0.218",
+        "name": "SpZc-F89BE9",
+        "ip": "192.168.0.224",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "HP ENVY 5000 series [E6A1FC]",
         "ip": "192.168.0.226",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
-        "name": "linux-2.local",
+        "name": "none-2.local",
         "ip": "192.168.0.228",
         "known": false,
-        "last_seen": "9:32 PM"
-      },
-      {
-        "name": "Unidentified device",
-        "ip": "192.168.0.234",
-        "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.240",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "none.local",
         "ip": "192.168.0.242",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       },
       {
         "name": "Unidentified device",
         "ip": "192.168.0.250",
         "known": false,
-        "last_seen": "9:32 PM"
+        "last_seen": "12:35 AM"
       }
     ]
   },
   "drives": [
     {
       "name": "Mini Internal",
-      "free": "44.0 GB free of 228 GB",
-      "health": "ok"
+      "free": "22.2 GB free of 228 GB",
+      "health": "warn"
     },
     {
       "name": "Kingston NVMe",
-      "free": "888 GB free of 931 GB",
+      "free": "879 GB free of 931 GB",
       "health": "ok"
     },
     {
@@ -514,7 +477,7 @@
     },
     {
       "name": "Alienware C:",
-      "free": "26.3 GB free of 101 GB",
+      "free": "35.8 GB free of 101 GB",
       "health": "ok"
     },
     {
@@ -524,12 +487,12 @@
     },
     {
       "name": "Lenovo C:",
-      "free": "286 GB free of 475 GB",
+      "free": "261 GB free of 475 GB",
       "health": "ok"
     },
     {
       "name": "Lenovo S: JayhilDrive",
-      "free": "676 GB free of 838 GB",
+      "free": "675 GB free of 838 GB",
       "health": "ok"
     },
     {
@@ -538,5 +501,5 @@
       "health": "off"
     }
   ],
-  "updated_at": "2026-11-29T21:35:14-05:00"
+  "updated_at": "2026-12-04T00:39:54-05:00"
 }
